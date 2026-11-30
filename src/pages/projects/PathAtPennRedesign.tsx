@@ -41,16 +41,6 @@ function PathAtPennRedesign() {
                     <h2>The Problem</h2>
                     <ul>
                         <li><span>No broadcast deal means coaches work from raw sideline footage</span></li>
-                        <li><span>Film review becomes hours of unstructured scrubbing</span></li>
-                        <li><span>Plays are drawn up on whiteboards, disconnected from game footage</span></li>
-                        <li><span>Frame-by-frame player tracking is manual or non-existent</span></li>
-                    </ul>
-                    <h2>The Solution</h2>
-                    <p>Ultifilm is a web-based film and play diagramming tool for Ultimate Frisbee players and coaches to...</p>
-                    <ul>
-                        <li><span>Annotate match footage</span></li>
-                        <li><span>Mark up key moments</span></li>
-                        <li><span>Build visual play diagrams</span></li>
                     </ul>
                 </section>
             </div >

@@ -68,14 +68,14 @@ function YoungChef() {
                         <div className="testing-section-text">
                             <h3 className="young-chef-h3">Navigation</h3>
                             <div className="problem-solution-pair">
-                                <p className="problem"><b>Problem:</b> Navigation layout was confusing because the bottom left button is usually to return to home, not to add something.</p>
+                                <p className="problem"><b>Problem:</b> Navigation layout confused users because the bottom left button is usually the home button.</p>
                                 <p className="arrow">↓</p>
-                                <p className="solution"><b>Solution:</b> Reordered the buttons in the footer so that the home page is in the bottom left corner and the add button is in the center.</p>
+                                <p className="solution"><b>Solution:</b> Reordered the buttons in the footer so that the home page is in the bottom left corner.</p>
                             </div>
                             <div className="problem-solution-pair">
                                 <p className="problem"><b>Problem:</b> The pop up screen for creating new recipes, lists, and plans was not intuitive and felt cluttered.</p>
                                 <p className="arrow">↓</p>
-                                <p className="solution"><b>Solution:</b> Changed the pop up screen to an animated overlay with circular buttons that match the icons of their respective features.</p>
+                                <p className="solution"><b>Solution:</b> Changed the pop up screen to an animated overlay with circular buttons and simple icons.</p>
                             </div>
                         </div>
                         <img src="./projects/young-chef/plusButton.png" alt="An image of the prototype with the new pop up screen" />
@@ -84,14 +84,14 @@ function YoungChef() {
                         <div className="testing-section-text">
                             <h3 className="young-chef-h3">Meal Planning</h3>
                             <div className="problem-solution-pair">
-                                <p className="problem"><b>Problem:</b> There was no way to see what exact day a user was planning meals for, which made it difficult to tell when a certain meal was planned for.</p>
+                                <p className="problem"><b>Problem:</b> There was no information about the calendar date when a user was planning meals.</p>
                                 <p className="arrow">↓</p>
-                                <p className="solution"><b>Solution:</b> Added a calendar to the top of the meal planning screen that allows users to navigate between days and view their planned meals.</p>
+                                <p className="solution"><b>Solution:</b> Added a calendar to the top of the meal planning screen, allowing users to see when they are planning for.</p>
                             </div>
                             <div className="problem-solution-pair">
-                                <p className="problem"><b>Problem:</b> No information was given in the meal planning screen about the nutritional information of the meals, which was a key feature that users wanted to be able to track.</p>
+                                <p className="problem"><b>Problem:</b> No information was given in the meal planning screen about the nutritional information of the meals.</p>
                                 <p className="arrow">↓</p>
-                                <p className="solution"><b>Solution:</b> Added a nutritional information panel similar to that in the recipe view so that users can easily see whether they are hitting their goals.</p>
+                                <p className="solution"><b>Solution:</b> Added a nutritional information panel similar to that in the recipe view so users can track their macros.</p>
                             </div>
                         </div>
                         <img src="./projects/young-chef/calendar.png" alt="An image of the meal planning screen" />
@@ -100,9 +100,9 @@ function YoungChef() {
                         <div className="testing-section-text">
                             <h3 className="young-chef-h3">Grocery Lists</h3>
                             <div className="problem-solution-pair">
-                                <p className="problem"><b>Problem:</b> Users want a way to store and reuse their grocery lists, but there was no way to view previously created lists.</p>
+                                <p className="problem"><b>Problem:</b> Users wanted a way to store and reuse the grocery lists they had created previously.</p>
                                 <p className="arrow">↓</p>
-                                <p className="solution"><b>Solution:</b> Added a screen with a list of all previously created grocery lists, which shows up when the user navigates to the grocery lists section.</p>
+                                <p className="solution"><b>Solution:</b> Added a screen with a list of all previously created grocery lists in the grocery lists tab.</p>
                             </div>
                         </div>
                         <img src="./projects/young-chef/groceryLists.png" alt="An image of the grocery lists screen" />

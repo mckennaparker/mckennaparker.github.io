@@ -6,7 +6,6 @@ import './App.css'
 // Main Page Imports
 import Nav from './components/Nav.tsx'
 import App from './App.tsx'
-import Blog from './pages/Blog.tsx'
 import Portfolio from './pages/Portfolio.tsx'
 import Resume from './pages/Resume.tsx'
 
@@ -28,9 +27,6 @@ import AnimationToolkit from './pages/projects/AnimationToolkit.tsx'
 import Ultifilm from './pages/projects/Ultifilm.tsx'
 import YoungChef from './pages/projects/YoungChef.tsx'
 import PathAtPennRedesign from './pages/projects/PathAtPennRedesign.tsx'
-
-// Blog Imports
-import HoudiniLearningLogFoundationsWelcome from './pages/blogposts/HoudiniLearningLogFoundationsWelcome.tsx'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
@@ -54,10 +50,6 @@ createRoot(document.getElementById('root')!).render(
             <Route path="gumball-simulation" element={<GumballSimulation />} />
             <Route path="winter-village" element={<ProceduralWinterVillage />} />
             <Route path="path-at-penn-redesign" element={<PathAtPennRedesign />} />
-          </Route>
-          <Route path="blog">
-            <Route index element={<Blog />} />
-            <Route path="houdini-learning-log-foundations-welcome" element={<HoudiniLearningLogFoundationsWelcome />} />
           </Route>
           <Route path="resume" element={<Resume />} />
         </Route>

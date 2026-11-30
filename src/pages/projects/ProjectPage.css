@@ -5,8 +5,8 @@
 }
 
 .project-content {
-    width: 90%;
-    max-width: 1200px;
+    width: 85%;
+    max-width: 1000px;
     margin: 2dvh auto;
     display: flex;
     flex-direction: column;

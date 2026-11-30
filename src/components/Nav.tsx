@@ -24,7 +24,6 @@ function Nav() {
                     <NavLink to="/portfolio/games" className="dropdown-link" onClick={onClick}><p>Game Dev</p></NavLink>
                     <NavLink to="/portfolio/tech-art" className="dropdown-link" onClick={onClick}><p>Tech Art</p></NavLink>
                     <NavLink to="/portfolio/design" className="dropdown-link" onClick={onClick}><p>Design</p></NavLink>
-                    <NavLink to="/blog" className={({ isActive }) => isActive ? "active middle-link" : "middle-link main-link"} onClick={onClick}><p>Blog</p></NavLink>
                     <NavLink to="/resume" className={({ isActive }) => isActive ? "active last-link" : "last-link main-link"} onClick={onClick}><p>Resume</p></NavLink>
                 </div>
                 <Footer />
